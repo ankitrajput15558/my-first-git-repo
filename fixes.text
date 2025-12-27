@@ -1,3 +1,8 @@
 I am a fix file which will be used to fix the bug.
+<<<<<<< HEAD
 fixed the footer area left sectin part.
 fixed sidebar upper section.
+=======
+another fix
+third bug fix
+>>>>>>> bug-fix
