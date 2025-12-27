@@ -1,6 +1,11 @@
 this is my file two git course.
 this is my second line.
 
+
 Added marketing section.
 creating new hader part.
 Accoring bug in this section.
+
+add footer note.
+this is anotehr section add.
+
